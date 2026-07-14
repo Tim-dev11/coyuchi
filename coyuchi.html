@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        .header{
+            width: 100%;
+            height: 100px;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        .coyuchiheading{
+            width: 20%;
+            height: 50px;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .undercoyuchiheading{
+            width: 100%;
+            height: 40px;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 70px;
+            font-size: 19px;
+        }
+        button{
+            background: white;
+            color: black;
+            border: 1px solid black;
+            cursor: pointer;
+            margin-top: 40px;
+            height: 40px;
+        }
+        .thefirstbigbox{
+            width: 100%;
+            height: 500px;
+            background-color: antiquewhite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url(images/duvet.jpg);
+            background-size: cover;
+        }
+        .thehotsleeper{
+            width: 50%;
+            height: 360px;
+            background-color: transparent;
+            color: white;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        .thehotsleeper h1, p{
+            margin: 0px;
+            padding: 0px;
+        }
+        .threeinonebox{
+            width: 100%;
+            height: 520px;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-top: 40px;
+        }
+        .threeinone{
+            width: 32%;
+            height: 510px;
+            background-color: white;
+        }
+        .picinthreeinone-1{
+            width: 100%;
+            height: 450px;
+            background-color: black;
+            background-image: url(images/sheetsets.webp);
+            background-size: cover;
+        }
+        .picinthreeinone-2{
+            width: 100%;
+            height: 450px;
+            background-color: black;
+            background-image: url(images/Pine-Cone-Hill-Parisienne-Velvet-Quilt-Shams-Closeup-Topaz.webp);
+            background-size: cover;
+        }
+        .picinthreeinone-3{
+            width: 100%;
+            height: 450px;
+            background-color: black;
+            background-image: url(images/Bath-image-mixed-towels-1920x1266_d9142d06-3960-4f5f-9933-d545895ab1db.jpg);
+            background-size: cover;
+        }
+        .textinthreeinone{
+            width: 100%;
+            height: 40px;
+            background-color: white;
+        }
+        .thesecondbigbox{
+            width: 100%;
+            height: 300px;
+            background-color: black;
+            margin-top: 50px;
+            padding-top: 200px;
+            background-image: url(images/beach-lying-girl-10688894.webp);
+            background-size: cover;
+            background-position: 100%;
+        }
+        .lighterblanketbox{
+            width: 30%;
+            height: 200px;
+            background-color:  transparent;
+            color: white;
+            margin-left: 20px;
+        }
+        .lighterblanketbox button{
+            margin: 0px;
+            padding: 0px;
+        }
+        .ourtoppicks{
+        width: 100%;
+        height: 70px;
+        background-color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+        }
+        .fourinonebox{
+            width: 100%;
+            height: 350px;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+        .fourinone{
+            width: 24%;
+            height: 330px;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .picinfourinone-1{
+            width: 100%;
+            height: 250px;
+            background-color: black;
+            background-image: url(images/FA25_OrganicPrintPercale_SheetSet_TidalMeadow_0823_grande.webp);
+            background-size: cover;
+        }
+        .picinfourinone-2{
+            width: 100%;
+            height: 250px;
+            background-color: black;
+            background-image: url(images/SP25_EEcom_RippledStripeBed_UndyedwSurf_A_022_1.webp);
+            background-size: cover;
+        }
+        .picinfourinone-3{
+            width: 100%;
+            height: 250px;
+            background-color: black;
+            background-image: url(images/SP26_DawnStripeOrganic_BeachTowel_MidnightIndigoStripe_0527.webp);
+            background-size: cover;
+        }
+        .picinfourinone-4{
+            width: 100%;
+            height: 250px;
+            background-color: black;
+            background-image: url(images/FA24_Temescal_TowelSet_Lagoon_6b4ca155-4c29-463e-b394-9660654ae1a7.webp);
+            background-size: cover;
+        }
+        .textinfourinone{
+            width: 100%;
+            height: 60px;
+            background-color: transparent;
+            color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .thirdbigbox{
+            width: 100%;
+            height: 2130px;
+            background-color: rgb(244, 239, 232);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .insidethirdbigbox{
+            width: 100%;
+            height: 520px;
+            background-color: rgb(244, 239, 232);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .picinsidethirdbigbox-1{
+            width: 50%;
+            height: 520px;
+            background-color: black;
+            background-image: url(images/FA24_BathroomVignette_Temescal_B_011.webp);
+            background-size: cover;
+        }
+        .picinsidethirdbigbox-2{
+            width: 50%;
+            height: 520px;
+            background-color: black;
+            background-image: url(images/travelessential.webp);
+            background-size: cover;
+        }
+        .picinsidethirdbigbox-3{
+            width: 50%;
+            height: 520px;
+            background-color: black;
+            background-image: url(images/picnicset.jpg);
+            background-size: cover;
+        }
+        .picinsidethirdbigbox-4{
+            width: 50%;
+            height: 520px;
+            background-color: black;
+            background-image: url(images/DL9A0046_1.webp);
+            background-size: cover;
+        }
+        .textboxinsidethirdbigbox{
+            width: 50%;
+            height: 520px;
+            background-color: transparent;
+            display: flex;
+            align-items: center;
+        }
+        .textforthirdbigbox{
+            width: 90%;
+            height: 200px;
+            background-color: transparent;
+            margin-left: 50px;
+            font-size: 20px;
+        }
+        .thecoyuchidifferencebox{
+            width: 100%;
+            height: 450px;
+            background-color: antiquewhite;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-image: url(images/SP24_OrganicCrinkledPercale_DuvetCover_Undyed_C_1764.webp);
+            background-size: cover;
+        }
+        .thecoyuchidifferencebox h1, p{
+            margin: 0px;
+            padding: 0px;
+        }
+        .reviewbox{
+            width: 100%;
+            height: 300px;
+            background-color: rgb(81, 116, 113);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .yapbox1{
+            width: 40%;
+            height: 50px;
+            background-color: transparent;
+            display: flex;
+            align-items: flex-end;
+            align-content: flex-end;
+            color: white;
+            margin-right: 700px;
+        }
+        .yapbox2{
+            width: 100%;
+            height: 180px;
+            background-color: transparent;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .fourthbigbox{
+            width: 100%;
+            height: 1300px;
+            background-color: rgb(113, 111, 111);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 35px;
+        }
+        .insidefourthbigbox{
+            width: 45%;
+            height: 1200px;
+            background-color: transparent;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .picinsidefourthbigbox-1{
+            width: 100%;
+            height: 700px;
+            background-color: brown;
+            background-image: url(images/Coyuchi_RawMaterials_Cotton_008_1.jpg);
+            background-size: cover;
+        }
+        .picinsidefourthbigbox-2{
+            width: 100%;
+            height: 600px;
+            background-color: brown;
+            background-image: url(images/shii.webp);
+            background-size: cover;
+        }
+        .textboxinsidefourthbigbox{
+            width: 100%;
+            height: 600px;
+            background-color: transparent;
+            display: flex;
+            align-items: center;
+        }
+        .textforfourthbigbox-1{
+            width: 80%;
+            height: 200px;
+            background-color: transparent;
+            color: white;
+        }
+        .textforfourthbigbox-2{
+            width: 85%;
+            height: 230px;
+            background-color: transparent;
+            color: white;
+            margin-left: 110px;
+            text-align: right;
+        }
+        .fifthbigbox{
+            width: 100%;
+            height: 450px;
+            background-color: antiquewhite;
+            display: flex;
+        }
+        .picinsidefifthbigbox{
+            width: 55%;
+            height: 450px;
+            background-color: black;
+            background-image: url(images/Coyuchi_Seascapes_Afternoon_147_1.webp);
+            background-size: cover;
+        }
+        .textboxinsidefifthbigbox{
+            width: 45%;
+            height: 450px;
+            background-color: rgb(91, 68, 25);
+            display: flex;
+            align-items: center;
+        }
+        .textforfifthbigbox{
+            width: 60%;
+            height: 370px;
+            background-color: transparent;
+            color: white;
+            margin-left: 70px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .coyuchiinreallifebox{
+            width: 100%;
+            height: 490px;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .textincoyuchiinreallifebox{
+            width: 93%;
+            height: 180px;
+            background-color: transparent;
+            color: black;
+            font-size: 24px;
+        }
+        .mainpicboxforcoyuchiinreallife{
+            width: 93%;
+            height: 280px;
+            background-color: transparent;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 13px;
+        }
+        .picboxforcoyuchiinreallife-1{
+            width: 24%;
+            height: 280px;
+            background-color: black;
+            background-image: url(images/duvet.jpg);
+            background-size: cover;
+        }
+         .picboxforcoyuchiinreallife-2{
+            width: 24%;
+            height: 280px;
+            background-color: black;
+            background-image: url(images/travelessential.webp);
+            background-size: cover;
+        } .picboxforcoyuchiinreallife-3{
+            width: 24%;
+            height: 280px;
+            background-color: black;
+            background-image: url(images/SP24_OrganicCrinkledPercale_DuvetCover_Undyed_C_1764.webp);
+            background-size: cover;
+        } .picboxforcoyuchiinreallife-4{
+            width: 24%;
+            height: 280px;
+            background-color: black;
+            background-image: url(images/Pine-Cone-Hill-Parisienne-Velvet-Quilt-Shams-Closeup-Topaz.webp);
+            background-size: cover;
+        }
+        .sixthbigbox{
+            width: 100%;
+            height: 550px;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-top: 120px;
+        }
+        .textboxforproductrecommendations{
+            width: 95%;
+            height: 80px;
+            background-color: transparent;
+            color: gray;
+            font-size: 35px;
+            display: flex;
+            align-items: center;
+        }
+        .boxunderproductrecommendation{
+            width: 95%;
+            height: 420px;
+            background-color: transparent;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+        }
+        .mainpicboxforsixthbigbox{
+            width: 24%;
+            height: 420px;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+        }
+        .picforsixtbigbox-1{
+            width: 100%;
+            height: 270px;
+            background-color: aquamarine;
+            background-image: url(images/mattresspad_alpinewhite_a_sp22_0910_f6b7dbf4-e9ce-4d04-8d6e-d55fcc6d9507.webp);
+            background-size: cover;
+        }
+         .picforsixtbigbox-2{
+            width: 100%;
+            height: 270px;
+            background-color: aquamarine;
+            background-image: url(images/FA25_OrganicPrintPercale_SheetSet_TidalMeadow_0823_grande.webp);
+            background-size: cover;
+        }
+         .picforsixtbigbox-3{
+            width: 100%;
+            height: 270px;
+            background-color: aquamarine;
+            background-image: url(images/FA24_Temescal_TowelSet_Lagoon_6b4ca155-4c29-463e-b394-9660654ae1a7.webp);
+            background-size: cover;
+        }
+         .picforsixtbigbox-4{
+            width: 100%;
+            height: 270px;
+            background-color: aquamarine;
+            background-image: url(images/FA24_Temescal_TowelSet_Lagoon_6b4ca155-4c29-463e-b394-9660654ae1a7.webp);
+            background-size: cover;
+        }
+        .textboxforsixthbigbox{
+            width: 100%;
+            height: 150px;
+            background-color: transparent;
+            color: black;
+            font-size: 19px;
+        }
+        .seventhbigbox{
+            width: 100%;
+            height: 500px;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .insideseventhbigbox-1{
+            width: 100%;
+            height: 440px;
+            background-color: rgb(56, 56, 56);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .textboxforseventhbigbox-1{
+            width: 16%;
+            height: 395px;
+            background-color: transparent;
+            color: white;
+            padding: 22px;
+        }
+        .textboxforseventhbigbox-1 p{
+            font-size: 17px;
+            line-height: 35px;
+        }
+        .textboxforseventhbigbox-2{
+            width: 22%;
+            height: 397px;
+            background-color: transparent;
+            padding: 23px;
+        }
+        .insideseventhbigbox-2{
+            width: 100%;
+            height: 50px;
+            background-color: rgb(56, 56, 56);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 230px;
+
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: background 0.3s ease, box-shadow 0.3s ease;
+            background: transparent; 
+        }
+
+    .navbar.scrolled {
+      background-color: #111;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    .logo {
+      color: #00bfa6;
+      font-weight: bold;
+      font-size: 30px;
+    }
+
+    .menu-toggle {
+      display: block;
+      cursor: pointer;
+    }
+
+    .menu-toggle div {
+      width: 25px;
+      height: 3px;
+      background: black;
+      margin: 4px 0;
+    }
+
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .navbar.open .nav-links {
+      display: flex;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      padding: 8px 10px;
+      border-radius: 4px;
+    }
+
+    .nav-links a:hover {
+      background-color: rgba(255,255,255,0.1);
+    }
+    .iconmainbox{
+        width: 20%;
+        height: 38px;
+        background-color: transparent;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        font-size: 20px;
+    }
+    </style>
+</head>
+<body>
+   <header>
+     <nav class="navbar" id="navbar">
+        <div class="menu-toggle" id="menu-toggle">
+          <div></div><div></div><div></div>
+        </div>
+  
+        <div class="logo">COYUCHI</div>
+        <div class="nav-links" id="nav-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="iconmainbox">
+            <p>🔍</p>
+            <p>👜</p>
+        </div>
+ 
+    </nav>
+   </header>
+    <div class="header">
+        <div class="coyuchiheading">
+            <h1><b>COYUCHI</b></h1>
+        </div>
+        <div class="undercoyuchiheading">
+            <p>Bedding</p>
+            <p>Matresses</p>
+            <p>Bath</p>
+            <p>Home</p>
+            <p>Loungewear</p>
+            <p>Sale</p>
+            <p>2nd Home Renewed™</p>
+        </div>
+    </div>
+    <div class="thefirstbigbox">
+        <div class="thehotsleeper">
+            <h1 style="font-size: 60px; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;"><b>The Hot Sleeper Shop</b></h1><br>
+            <p style="font-size: 23px;">Naturally breathable layers that keeps you feeling cool,<br> comfortable and restored all summer long.</p>
+            <button><b>EXPLORE THE SHOP</b></button>
+        </div>
+    </div>
+    <div class="threeinonebox">
+        <div class="threeinone">
+            <div class="picinthreeinone-1"></div>
+            <div class="textinthreeinone">
+                <h3>SHEET SETS></h3>
+            </div>
+        </div>
+        <div class="threeinone">
+            <div class="picinthreeinone-2"></div>
+            <div class="textinthreeinone">
+                <h3>DUVET COVERS></h3>
+            </div>
+        </div>
+        <div class="threeinone">
+            <div class="picinthreeinone-3"></div>
+            <div class="textinthreeinone">
+                <h3>TOWELS></h3>
+            </div>
+        </div>
+    </div>
+    <div class="thesecondbigbox">
+        <div class="lighterblanketbox">
+            <h1 style="font-size: 50px;"><b>Lighter Blankets.<br>Deeper Rest.</b></h1>
+            <button><b>SHOP BLANKETS & COVERLETS</b></button>
+        </div>
+    </div>
+    <div class="ourtoppicks">
+        <h1 style="font-size: 40px;"><b>Our Top Picks for Summer</b></h1>
+    </div>
+    <div class="fourinonebox">
+        <div class="fourinone">
+            <div class="picinfourinone-1"></div>
+            <div class="textinfourinone">
+                <p style="font-size: 20px;"><b>Print Percale Sheet Set</b></p>
+            </div>
+        </div>
+        <div class="fourinone">
+            <div class="picinfourinone-2"></div>
+            <div class="textinfourinone">
+                <p style="font-size: 20px;"><b>Rippled Stripe Duvet Set</b></p>
+            </div>
+        </div>
+        <div class="fourinone">
+            <div class="picinfourinone-3"></div>
+            <div class="textinfourinone">
+                <p style="font-size: 20px;"><b>Dawn Stripe Beach Towel</b></p>
+            </div>
+        </div>
+        <div class="fourinone">
+            <div class="picinfourinone-4"></div>
+            <div class="textinfourinone">
+                <p style="font-size: 20px;"><b>Temescal Organic Towels</b></p>
+            </div>
+        </div>
+    </div>
+    <div class="thirdbigbox">
+        <div class="insidethirdbigbox">
+            <div class="picinsidethirdbigbox-1"></div>
+            <div class="textboxinsidethirdbigbox">
+                <div class="textforthirdbigbox">
+                    <h1><b>Soften Up Your<br>Post Shower Ritual</b></h1>
+                    <p style="font-size: 17px;"><b><u>SHOP TOWELS</u></b></p>
+                </div>
+            </div>
+        </div>
+        <div class="insidethirdbigbox">
+            <div class="textboxinsidethirdbigbox">
+                <div class="textforthirdbigbox">
+                    <h1><b>Travel Essentials For<br>Your Next Destination</b></h1>
+                    <p style="font-size: 17px;"><b><u>THE TRAVEL EDIT</u></b></p>
+                </div>
+            </div>
+            <div class="picinsidethirdbigbox-2"></div>
+        </div>
+        <div class="insidethirdbigbox">
+            <div class="picinsidethirdbigbox-3"></div>
+            <div class="textboxinsidethirdbigbox">
+                <div class="textforthirdbigbox">
+                    <h1><b>Summer Linens for<br>Al Fresco Celebrations</b></h1>
+                    <p style="font-size: 17px;"><b><u>SHOP DINING</u></b></p>
+                </div>
+            </div>
+        </div>
+        <div class="insidethirdbigbox">
+            <div class="textboxinsidethirdbigbox">
+                <div class="textforthirdbigbox">
+                    <h1><b>Award-Winning Bedding Top<br>Editors Love</b></h1>
+                    <p style="font-size: 17px;"><b><u>SHOP AWARD WINNERS</u></b></p>
+                </div>
+            </div>
+            <div class="picinsidethirdbigbox-4"></div>
+        </div>
+    </div>
+    <div class="thecoyuchidifferencebox">
+        <h1 style="font-size: 60px;"><b>The Coyuchi Differene</b></h1>
+        <br>
+        <p style="font-size: 20px;">Your skin deserves the best. Choosing Coyuchi means you're surrounding yourself with <br>the most natural fibres on Earth-100% organic, non toxic, safe for you and the planet.</p><br>
+        <p style="font-size: 80px;">🙂—🙂—🙂—🙂</p><br>
+        <button><b>SHOP BEST SELLERS</b></button>
+    </div>
+    <div class="reviewbox">
+        <div class="yapbox1">
+            <p><b>SEE WHAT PEOPLE ARE SAYING</b></p>
+        </div>
+        <div class="yapbox2">
+            <h2 style="font-size: 33px;"><b>"Coyuchi designed the kind of cotton robe that'll get better with each wash</b></h2>
+            <p style="font-size: 17px;"><u>-Architectural Digest</u></p>
+        </div>
+    </div>
+    <div class="fourthbigbox">
+        <div class="insidefourthbigbox">
+            <div class="picinsidefourthbigbox-1"></div>
+            <div class="textboxinsidefourthbigbox">
+                <div class="textforfourthbigbox-2">
+                    <h1><b>Gently Loved Fully Renewed</b></h1>
+                    <p style="font-size: 19px; line-height: 25px;">Nature's enduring power is echoed in the circularity of 2nd Home Renewed™. Each item is reconditioned or restored to ensure uncompromising quality and a fresh life in your home.</p><br>
+                    <p><u><b>LEARN MORE</b></u></p>
+                </div>
+            </div>
+        </div>
+        <div class="insidefourthbigbox">
+            <div class="textboxinsidefourthbigbox">
+                <div class="textforfourthbigbox-1">
+                    <h1><b>The Beauty of Organic Cotton</b></h1>
+                    <p style="font-size: 19px; line-height: 25px;">Fibres that come from nature are perfect just the way they are. That's why each Coyuchi piece is designed with care and consideration, and we use only 100% organic cotton.<br><b><u>READ MORE</u></b></p>
+                    
+                </div>
+            </div>
+            <div class="picinsidefourthbigbox-2"></div>
+        </div>
+    </div>
+    <div class="fifthbigbox">
+        <div class="picinsidefifthbigbox"></div>
+        <div class="textboxinsidefifthbigbox">
+            <div class="textforfifthbigbox">
+                <h1><b>Our Beliefs</b></h1>
+                <p style="font-size: 19px; line-height: 23px;">We believe in living luxury without <br>compromising your values</p>
+                <br><br>
+                <p style="font-size: 19px; line-height: 23px;">We believe in nurturing the well-<br>being of people and our planet</p>
+                <br><br>
+                <p style="font-size: 19px; line-height: 23px;">We believe in cultivating the<br> transformative gifts of the earth</p>
+                <br><br>
+                <p><b><u>OUR STORY</u></b></p>
+            </div>
+        </div>
+    </div>
+    <div class="coyuchiinreallifebox">
+        <div class="textincoyuchiinreallifebox">
+            <h1><b>Coyuchi in Real Life</b></h1>
+            <p style="font-size: 22px;">Get inspired by authentic and diverse looks, curated by real people.</p>
+        </div>
+        <div class="mainpicboxforcoyuchiinreallife">
+            <div class="picboxforcoyuchiinreallife-1"></div>
+            <div class="picboxforcoyuchiinreallife-2"></div>
+            <div class="picboxforcoyuchiinreallife-3"></div>
+            <div class="picboxforcoyuchiinreallife-4"></div>
+        </div>
+    </div>
+    <div class="sixthbigbox">
+        <div class="textboxforproductrecommendations">
+            <h3><b>Product Recommendation</b></h3>
+        </div>
+        <div class="boxunderproductrecommendation">
+            <div class="mainpicboxforsixthbigbox">
+                <div class="picforsixtbigbox-1"></div>
+                <div class="textboxforsixthbigbox">
+                    <h3><b>Organic Cotton Mattress<br> Pad</b></h3>
+                    <p>$198.00 - $328.00</p>
+                </div>
+            </div>
+            <div class="mainpicboxforsixthbigbox">
+                <div class="picforsixtbigbox-2"></div>
+                <div class="textboxforsixthbigbox">
+                    <h3><b>Organic Crinkled Percale™ Sheet Sets</b></h3>
+                    <p>$148.00 - $228.00</p>
+                </div>
+            </div>
+            <div class="mainpicboxforsixthbigbox">
+                <div class="picforsixtbigbox-3"></div>
+                <div class="textboxforsixthbigbox">
+                    <h3><b>Cloud Loom™ Organic Towels</b></h3>
+                    <p>$18.00 - $238.00</p>
+                </div>
+            </div>
+            <div class="mainpicboxforsixthbigbox">
+                <div class="picforsixtbigbox-4"></div>
+                <div class="textboxforsixthbigbox">
+                    <h3><b>Air Weight® Organic <br>Towels</b></h3>
+                    <p>$8.00 - $148.00</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="seventhbigbox">
+        <div class="insideseventhbigbox-1">
+            <div class="textboxforseventhbigbox-1">
+                <h3><b>COMPANY</b></h3>
+                <p>Our Story<br>Our Impact<br>2nd Home Take Back Programme<br>Press<br>Careers<br>Leadership Team</p>
+            </div>
+            <div class="textboxforseventhbigbox-1">
+                <h3><b>DISCOVER COYUCHI</b></h3>
+                <p>Stores & Storekits<br>Corporate Sales & Gifting<br>Trade<br>Hospitality<br>Wholesale Application<br>Our Blog</p>
+            </div>
+            <div class="textboxforseventhbigbox-1">
+                <h3><b>CUSTOMER CARE</b></h3>
+                <p>My Account<br>Returns<br>FAQs<br>Contact Us<br>Shipping<br>Track Your Order<br>Virtual Gift Card</p>
+            </div>
+            <div class="textboxforseventhbigbox-1">
+                <h3><b>FOLLOW US</b></h3>
+                <p>Instagram<br>Pinterest<br>Facebook<br>Linkedln<br>Request a Catalog</p>
+            </div>
+            <div class="textboxforseventhbigbox-2">
+                <h3><b>Enjoy 15%  Off Your First Order</b></h3>
+                <form>
+                    <input type="email" id="email" placeholder="Email" >
+                </form>
+                <br>
+                <p style="line-height: 23px;">Exclusions apply. For first-time customers only. No minimum required.</p>
+            </div>
+        </div>
+        <div class="insideseventhbigbox-2">
+            <h3><b>©2026 COYUCHI. All Rights Reserved</b></h3>
+            <h4 style="font-size: 16px;">Terms + Conditions | Privacy Policy | Accessibility Statement | Do Not Sell My Personal Information.</h4>
+        </div>
+    </div>
+</body>
+</html>
